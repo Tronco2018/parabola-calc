@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Risolvi parabola</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="main">
+        <canvas id="c" width="500" height="300"></canvas>
+        <div>
+            <div>
+                <p id="formula">y = ax² + by + c</p>
+            </div>
+            <label for="a">a:</label><input id="a" type="number" placeholder="a">
+            <br>
+            <label for="b">b:</label><input id="b" type="number" placeholder="b">
+            <br>
+            <label for="c">c:</label><input id="cn" type="number" placeholder="c">
+            <br>
+            <label for="scale">scala:</label><input id="scale" type="number" placeholder="3">
+            <br>
+            <label for="diseq">simb:</label><input id="diseq" placeholder="> / >= / < / <=">
+            <br>
+            <button onclick="submit()">Submit</button>
+        </div>
+    </div>
+    <div>
+        <br>
+        <div class="data-div">
+            <p id="delta">Δ:</p>
+            <p id="x1">x1:</p>
+            <p id="x2">x2:</p>
+            <p id="result"></p>
+        </div>
+    </div>
+</body>
+</html>
